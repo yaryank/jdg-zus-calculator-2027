@@ -1,5 +1,7 @@
 # JDG ZUS calculator 2027 (Poland)
 
+[![test](https://github.com/yaryank/jdg-zus-calculator-2027/actions/workflows/test.yml/badge.svg)](https://github.com/yaryank/jdg-zus-calculator-2027/actions/workflows/test.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![Online calculator](https://img.shields.io/badge/online-jdgua.pl-0F7A5C.svg)](https://jdgua.pl/kalkulator-jdg/)
+
 Open-source calculator of taxes and contributions for a **JDG** (jednoosobowa działalność gospodarcza, sole proprietorship) in Poland, **2027 rates**: ZUS social contributions by stage, **składka zdrowotna** (health contribution) and **PIT** on **skala**, **liniowy** and **ryczałt**, joint filing with a spouse, **Mały ZUS Plus**, and an employee's net salary on umowa o pracę.
 
 This is the calculation engine behind the free calculators on **[jdgua.pl](https://jdgua.pl)** (Ukrainian) and **[jdgua.pl/ru](https://jdgua.pl/ru/)** (Russian). One file, no dependencies, no DOM, tested.
