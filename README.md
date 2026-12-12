@@ -6,6 +6,8 @@ Open-source calculator of taxes and contributions for a **JDG** (jednoosobowa dz
 
 This is the calculation engine behind the free calculators on **[jdgua.pl](https://jdgua.pl)** (Ukrainian) and **[jdgua.pl/ru](https://jdgua.pl/ru/)** (Russian). One file, no dependencies, no DOM, tested.
 
+> **Rates checked on 12 December 2026.** Values for 2027 that are announced later (the ryczałt health contribution from February 2027) will be updated here and on jdgua.pl. Written with the help of Claude (Anthropic) and checked against the calculators on jdgua.pl.
+
 **Українською:** [нижче](#українською) · онлайн-калькулятор: [jdgua.pl/kalkulator-jdg](https://jdgua.pl/kalkulator-jdg/)
 
 ## Try it online
@@ -42,6 +44,8 @@ employee(4950).net;                                                 // 3703.93, 
 All amounts are monthly, in zł; revenue and costs are assumed equal every month.
 
 ## 2027 parameters
+
+Checked on 12.12.2026.
 
 | Parameter | 2027 | Source |
 |---|---|---|
@@ -84,6 +88,8 @@ Approximate calculations for information only. This is not tax, legal or account
 - [Mały ZUS Plus 2027: хто має право і скільки платити](https://jdgua.pl/maly-zus-plus/)
 - [Як відкрити JDG покроково](https://jdgua.pl/jak-zalozyc-jdg/)
 - [Податки в Польщі 2027: працівник і JDG](https://jdgua.pl/podatki-w-polsce/)
+
+Ставки перевірено 12.12.2026; значення на 2027 рік, які оголосять пізніше (składka zdrowotna на ryczałt з лютого 2027), оновимо тут і на jdgua.pl. Код написано з допомогою Claude (Anthropic) і звірено з калькуляторами на jdgua.pl.
 
 Розрахунки орієнтовні й мають лише інформаційний характер. Це не податкова консультація (не doradztwo podatkowe за польським законом), не юридична чи бухгалтерська порада. Ставки і правила можуть змінитися, код може містити помилки. Автори не відповідають за рішення, прийняті на підставі цих розрахунків. Свою ситуацію перевірте з бухгалтером або в податковій.
 
