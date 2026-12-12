@@ -1,0 +1,13 @@
+{
+  "name": "jdg-zus-calculator-2027",
+  "version": "1.0.0",
+  "description": "ZUS, PIT and health contribution (składka zdrowotna) calculator for a JDG in Poland, 2027 rates: skala, liniowy, ryczałt, Mały ZUS Plus, employee net salary.",
+  "type": "module",
+  "main": "jdg2027.mjs",
+  "exports": "./jdg2027.mjs",
+  "scripts": { "test": "node --test" },
+  "keywords": ["zus", "jdg", "poland", "pit", "ryczalt", "skala", "liniowy", "skladka-zdrowotna", "maly-zus-plus", "tax-calculator", "2027"],
+  "homepage": "https://jdgua.pl",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
