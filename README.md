@@ -63,9 +63,11 @@ node --test
 
 Values in the tests are cross-checked with the calculators on jdgua.pl.
 
-## Not tax advice
+## Disclaimer
 
-Approximate calculations for information only. Check your case with an accountant ([how to choose one](https://jdgua.pl/ksiegowy-dla-jdg/)) or the tax office.
+Approximate calculations for information only. This is not tax, legal or accounting advice and not *doradztwo podatkowe* within the meaning of the Polish Act on tax advisory services (ustawa o doradztwie podatkowym). Rates and rules may change; the code may contain errors. The authors are not liable for decisions made on the basis of these calculations (see also the [LICENSE](LICENSE), provided "as is"). Check your case with an accountant ([how to choose one](https://jdgua.pl/ksiegowy-dla-jdg/)) or the tax office. Terms of use of the website: [jdgua.pl/regulamin](https://jdgua.pl/regulamin/).
+
+**Zastrzeżenie (PL).** Obliczenia mają charakter wyłącznie informacyjny i orientacyjny. Nie stanowią doradztwa podatkowego w rozumieniu ustawy o doradztwie podatkowym ani porady prawnej lub księgowej. Stawki i przepisy mogą się zmienić, a kod może zawierać błędy. Autorzy nie ponoszą odpowiedzialności za decyzje podjęte na podstawie tych obliczeń. Swoją sytuację należy sprawdzić z księgowym lub w urzędzie skarbowym.
 
 ---
 
@@ -81,7 +83,7 @@ Approximate calculations for information only. Check your case with an accountan
 - [Як відкрити JDG покроково](https://jdgua.pl/jak-zalozyc-jdg/)
 - [Податки в Польщі 2027: працівник і JDG](https://jdgua.pl/podatki-w-polsce/)
 
-Розрахунки орієнтовні, це не податкова консультація.
+Розрахунки орієнтовні й мають лише інформаційний характер. Це не податкова консультація (не doradztwo podatkowe за польським законом), не юридична чи бухгалтерська порада. Ставки і правила можуть змінитися, код може містити помилки. Автори не відповідають за рішення, прийняті на підставі цих розрахунків. Свою ситуацію перевірте з бухгалтером або в податковій.
 
 ## License
 
